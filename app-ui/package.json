@@ -1,0 +1,74 @@
+{
+  "name": "react-dashboard",
+  "version": "0.1.0",
+  "private": true,
+  "dependencies": {
+    "@ag-grid-community/client-side-row-model": "^32.3.9",
+    "@ag-grid-community/core": "^32.3.3",
+    "@ag-grid-community/react": "^32.3.9",
+    "@ag-grid-community/styles": "^33.0.2",
+    "@badeball/cypress-cucumber-preprocessor": "^24.0.1",
+    "@bahmutov/cypress-esbuild-preprocessor": "^2.2.8",
+    "@emotion/react": "^11.14.0",
+    "@emotion/styled": "^11.14.1",
+    "@mui/icons-material": "^9.1.1",
+    "@mui/material": "^9.1.2",
+    "@mui/types": "^9.0.0",
+    "@testing-library/user-event": "^14.6.1",
+    "@types/jest": "^30.0.0",
+    "@types/node": "^25.9.3",
+    "@types/react": "^19.2.17",
+    "@types/react-dom": "^19.2.3",
+    "ag-grid-community": "^35.3.1",
+    "ag-grid-react": "^35.3.1",
+    "axios": "^1.18.1",
+    "apexcharts": "^5.15.2",
+    "bootstrap": "^5.3.8",
+    "cypress": "^15.18.0",
+    "esbuild": "^0.28.1",
+    "flag-icons": "^7.5.0",
+    "framer-motion": "^12.40.0",
+    "http-proxy-middleware": "^4.1.1",
+    "react": "^19.2.7",
+    "react-apexcharts": "^2.1.1",
+    "react-dom": "^19.2.7",
+    "react-intl": "^10.1.13",
+    "react-pro-sidebar": "^2.0.0-alpha.1",
+    "react-router-dom": "^7.18.0",
+    "typescript": "^6.0.3"
+  },
+  "scripts": {
+    "build": "vite build",
+    "test": "jest",
+    "dev": "vite",
+    "preview": "vite preview"
+  },
+  "browserslist": {
+    "production": [
+      ">0.2%",
+      "not dead",
+      "not op_mini all"
+    ],
+    "development": [
+      "last 1 chrome version",
+      "last 1 firefox version",
+      "last 1 safari version"
+    ]
+  },
+  "devDependencies": {
+    "@babel/core": "^8.0.1",
+    "@babel/preset-env": "^8.0.2",
+    "@babel/preset-react": "^8.0.1",
+    "@babel/preset-typescript": "^8.0.1",
+    "@testing-library/dom": "^10.4.1",
+    "@testing-library/jest-dom": "^6.9.1",
+    "@testing-library/react": "^16.3.2",
+    "@vitejs/plugin-react": "^6.0.2",
+    "babel-jest": "^30.4.1",
+    "jest": "^30.4.2",
+    "jest-environment-jsdom": "^30.4.1",
+    "sass": "^1.101.0",
+    "ts-node": "^10.9.1",
+    "vite": "^8.0.16"
+  }
+}
